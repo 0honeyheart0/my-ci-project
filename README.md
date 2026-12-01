@@ -1,10 +1,10 @@
 ##
 (Flask) with vulnerabilities, работающее с PostgreSQL.
-CI (Continuous Integration):** GitHub Actions. 
-CD (Continuous Deployment):** Fluxcd (GitOps).
-Управление секретами:** HashiCorp Vault 
-Оркестратор: Kubernetes (Minikube).
-Сеть: Cilium (CNI).
+**CI (Continuous Integration):** GitHub Actions. 
+**CD (Continuous Deployment):** Fluxcd (GitOps).
+**Управление секретами:** HashiCorp Vault 
+**Оркестратор:** Kubernetes (Minikube).
+**Сеть:** Cilium (CNI).
 
 ##
 	**Start project**
