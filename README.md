@@ -1,5 +1,4 @@
-##
-(Flask) with vulnerabilities, работающее с PostgreSQL.
+App with vulnerabilities, работающее с PostgreSQL.
 **CI (Continuous Integration):** GitHub Actions. 
 **CD (Continuous Deployment):** Fluxcd (GitOps).
 **Управление секретами:** HashiCorp Vault 
