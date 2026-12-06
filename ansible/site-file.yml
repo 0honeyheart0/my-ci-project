@@ -1,0 +1,16 @@
+---
+- name: Install Docker using external role
+  hosts: all
+  become: yes
+
+  vars:
+    docker_users:
+      - "{{ ansible_user }}"
+    docker_packages:
+      - "docker-ce"
+      - "docker-ce-cli"
+      - "containerd.io"
+      - "docker-compose-plugin"
+
+  roles:
+    - role: geerlingguy.docke
