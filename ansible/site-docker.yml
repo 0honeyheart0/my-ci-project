@@ -13,4 +13,4 @@
       - "docker-compose-plugin"
 
   roles:
-    - role: geerlingguy.docke
+    - role: geerlingguy.docker

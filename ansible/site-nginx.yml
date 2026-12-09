@@ -1,0 +1,14 @@
+---
+- name: Deploy Nginx Config with Jinja2
+  hosts: localhost
+  connection: local
+  become: yes
+
+  vars:
+    server_name: "myapp.local"
+    backend_host: "myapp-service"
+    backend_port: 5432
+    ssl_enabled: true
+
+  roles:
+    - role: nginx-config

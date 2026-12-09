@@ -1,0 +1,13 @@
+---
+- name: nginx conf directory
+  file:
+    path: /etc/nginx/conf.d
+    state: directory
+    mode: '0755'
+
+- name: Generate Nginx conffrom Jinja2
+  template:
+    src: site.conf.j2
+    dest: /etc/nginx/conf.d/myapp.conf
+    mode: '0644'
+  notify: Reload Nginx

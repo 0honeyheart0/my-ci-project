@@ -1,0 +1,15 @@
+server {
+    listen {{ nginx_port }};
+    server_name {{ server_name }};
+
+    location / {
+        proxy_pass http://{{ backend_host }}:{{ backend_port }};
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        {% if ssl_enabled %}
+        proxy_set_header X-Forwarded-Proto https;
+        {% else %}
+        proxy_set_header X-Forwarded-Proto http;
+        {% endif %}
+    }
+}

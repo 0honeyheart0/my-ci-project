@@ -1,0 +1,6 @@
+---
+nginx_port: 80
+server_name: "myapp.local"
+backend_host: "127.0.0.1"
+backend_port: 5000
+ssl_enabled: false
