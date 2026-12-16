@@ -1,0 +1,18 @@
+---
+- name: Show kernel version
+  debug:
+    msg: "Kernel: {{ ansible_kernel }}"
+
+- name: Show memory total
+  debug:
+    msg: "Total RAM: {{ ansible_memtotal_mb }} MB"
+
+- name: Warning if low memory
+  debug:
+    msg: "WARNING: Only {{ ansible_memtotal_mb }} MB RAM. Recommended 2048+ MB."
+  when: ansible_memtotal_mb < 2048
+
+- name: Show disk usage
+  debug:
+    msg: "Mount {{ item.mount }} has {{ (item.size_available / 1024 / 1024 / 1024) | round(2) }} GB available"
+  loop: "{{ ansible_mounts }}"

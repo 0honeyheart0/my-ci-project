@@ -1,0 +1,21 @@
+---
+- name: Install packages on Debian
+  apt:
+    name:
+      - apt-utils
+      - curl
+      - git
+      - vim
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install packages on RedHat
+  yum:
+    name:
+      - yum-utils
+      - curl
+      - git
+      - vim
+    state: present
+  when: ansible_os_family == "RedHat"

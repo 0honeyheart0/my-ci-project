@@ -1,0 +1,7 @@
+---
+- name: Check system facts
+  hosts: localhost
+  connection: local
+
+  roles:
+    - role: system-check
